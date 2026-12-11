@@ -1,0 +1,2 @@
+package com.ridehailing.model.ride;
+public enum RideStatus { REQUESTED, CAPTAIN_ASSIGNED, CAPTAIN_ARRIVED, IN_PROGRESS, PAYMENT_PENDING, COMPLETED, CANCELLED }

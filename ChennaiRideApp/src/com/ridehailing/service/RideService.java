@@ -1,0 +1,3 @@
+package com.ridehailing.service;
+import com.ridehailing.model.common.*; import com.ridehailing.model.user.*; import com.ridehailing.model.ride.*; import com.ridehailing.notification.*; import java.util.*;
+public class RideService { private final List<Notifier> notifiers=new ArrayList<>(); public void addNotifier(Notifier n){notifiers.add(n);} public Ride book(Customer c,Captain cap,Location from,Location to,int minutes){if(!ServiceArea.contains(from)||!ServiceArea.contains(to))throw new IllegalArgumentException("Pickup and destination must be inside Chennai service area");Ride r=new Ride(c,cap,from,to,minutes);r.assign();for(Notifier n:notifiers)n.send(c.getPhone(),"Your ride "+r.getId()+" has been assigned. Fare estimate: "+r.getEstimatedFare());return r;} }
