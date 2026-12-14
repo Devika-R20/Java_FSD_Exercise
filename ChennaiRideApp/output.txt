@@ -1,0 +1,83 @@
+======================================
+       CHENNAI RIDE APPLICATION
+======================================
+
+========== CHENNAI WORLD ==========
+
+CUSTOMERS
+CUS-1001 - Devika
+CUS-1002 - Priya
+CUS-1003 - Arun
+CUS-1004 - Karthik
+
+CAPTAINS
+CAP-2001 - Ravi - BIKE - AVAILABLE
+CAP-2002 - Kumar - BIKE - AVAILABLE
+CAP-2003 - Suresh - AUTO - AVAILABLE
+CAP-2004 - Mani - AUTO - AVAILABLE
+CAP-2005 - Vijay - CAB_ECONOMY - AVAILABLE
+CAP-2006 - Ajith - CAB_ECONOMY - AVAILABLE
+CAP-2007 - Prakash - CAB_PREMIUM - AVAILABLE
+CAP-2008 - Dinesh - CAB_PREMIUM - AVAILABLE
+
+Total customers: 4
+Total captains: 8
+===================================
+
+========== WORKED FARE EXAMPLES ==========
+Worked example 1: ₹80 + (5.944 km × ₹20) + (20 min × ₹2) = ₹238.88
+Worked example 2: ₹80 + (3.9 km × ₹20) + (10 min × ₹2) = ₹178.00
+
+========== SIMULATED DAY ==========
+Customers registered: 4
+Captains registered: 8
+Completed sample rides: 2
+Ride 1 collected: ₹238.88
+Ride 2 collected: ₹178.00
+Total collections: ₹416.88
+Ledger total: ₹416.88
+
+========== SELF CHECK (35 CHECKS) ==========
+[PASS] Money addition
+[PASS] Money subtraction
+[PASS] Money multiplication
+[PASS] Money percentage
+[PASS] Money equality
+[PASS] Money greater-than
+[PASS] Money less-than
+[PASS] Money zero factory
+[PASS] Money rounds to two decimals
+[PASS] Negative money rejected
+[PASS] Same-location distance is zero
+[PASS] Chennai places have positive distance
+[PASS] Distance is symmetric
+[PASS] Location within its own radius
+[PASS] Location outside a smaller radius
+[PASS] Invalid latitude rejected
+[PASS] Invalid longitude rejected
+[PASS] Bike vehicle type
+[PASS] Bike seat capacity
+[PASS] Auto vehicle type
+[PASS] Auto seat capacity
+[PASS] Economy cab vehicle type
+[PASS] Economy cab seat capacity
+[PASS] Premium cab vehicle type
+[PASS] Premium cab seat capacity
+[PASS] Vehicle identity uses registration
+[PASS] Minimum fare is applied
+[PASS] Negative ride distance rejected
+[PASS] Travel time is at least one minute
+[PASS] Peak congestion increases travel time
+[PASS] Fare service calculates vehicle fare
+[PASS] Surge fare calculation
+[PASS] Waiting charge has three-minute grace
+[PASS] Waiting charge after grace period
+[PASS] Invalid surge multiplier rejected
+--------------------------------------------
+SelfCheck: 35/35 checks passed
+SelfCheck failures: 0
+SelfCheck status: ALL PASS
+
+========== END OF SIMULATED DAY ==========
+Books balanced: YES
+Simulated day completed successfully.

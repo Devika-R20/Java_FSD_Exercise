@@ -1,8 +1,0 @@
-CHENNAI RIDE APP
-Sample run (fare amount may display with a rupee symbol depending on terminal encoding):
-[NOTIFICATION to +91 98401 23456] Your ride CR-1001 has been assigned.
-CR-1001 | CAPTAIN_ASSIGNED | Egmore to T Nagar
-Ride started.
-Ride completed.
---- SELF CHECK ---
-SelfCheck: 3/3 checks passed
