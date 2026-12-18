@@ -9,7 +9,14 @@ POST / PUT / PATCH / DELETE must send the same value in the `X-XSRF-TOKEN` heade
 
 MongoDB uses **only two collections**: `users` and `requests`. SLA, decision, user snapshots and history are embedded inside each request document.
 
-DEPLOYED BACKEND:https://java-fsd-exercise-rdg8.onrender.com/
+1.LIVE FRONTEND :https://java-fsd-exercise-one.vercel.app
+
+2.DEPLOYED BACKEND:https://java-fsd-exercise-rdg8.onrender.com/
+
+3.FRONTEND URL :https://github.com/Devika-R20/Java_FSD_Exercise/tree/main/Approvel-Workflow-FrontEnd
+
+4.BACKEND URL:https://github.com/Devika-R20/Java_FSD_Exercise/tree/main/approval-workflow-httponly-cookie-csrf
+
 
 ## Run
 
