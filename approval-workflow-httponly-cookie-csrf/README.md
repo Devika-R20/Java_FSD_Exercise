@@ -9,6 +9,8 @@ POST / PUT / PATCH / DELETE must send the same value in the `X-XSRF-TOKEN` heade
 
 MongoDB uses **only two collections**: `users` and `requests`. SLA, decision, user snapshots and history are embedded inside each request document.
 
+DEPLOYED BACKEND:https://java-fsd-exercise-rdg8.onrender.com/
+
 ## Run
 
 Requires JDK 21+, Maven 3.9+, and Docker (or a local MongoDB on port 27017).
