@@ -7,6 +7,11 @@ so the HttpOnly cookie and the XSRF-TOKEN cookie stay first-party (no CORS setup
 
 2.DEPLOYED BACKEND:https://java-fsd-exercise-rdg8.onrender.com/
 
+3.FRONTEND URL :https://github.com/Devika-R20/Java_FSD_Exercise/tree/main/Approvel-Workflow-FrontEnd
+
+4.BACKEND URL:https://github.com/Devika-R20/Java_FSD_Exercise/tree/main/approval-workflow-httponly-cookie-csrf
+
+
 
 
 ## Demo accounts
