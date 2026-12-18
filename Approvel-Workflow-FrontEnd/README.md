@@ -2,7 +2,10 @@
 
 Vite + React 19 + React Router + Axios. Talks to the Spring Boot backend through the Vite proxy,
 so the HttpOnly cookie and the XSRF-TOKEN cookie stay first-party (no CORS setup needed).
-1.Frontend :https://java-fsd-exercise-one.vercel.app
+
+1.LIVE FRONTEND :https://java-fsd-exercise-one.vercel.app
+
+2.DEPLOYED BACKEND:https://java-fsd-exercise-rdg8.onrender.com/
 
 ## Run
 
