@@ -1,0 +1,8 @@
+com\example\jokes\controller\exception\GlobalExceptionHandler.class
+com\example\jokes\controller\JokeController.class
+com\example\jokes\service\JokeService.class
+com\example\jokes\controller\exception\ErrorResponse.class
+com\example\jokes\dto\JokeResponse.class
+com\example\jokes\controller\exception\ResourceNotFoundException.class
+com\example\jokes\JokesApplication.class
+com\example\jokes\config\RestClientConfig.class
